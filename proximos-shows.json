@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-05T00:07:16-03:00",
+  "atualizado_em": "2026-12-05T00:09:25-03:00",
   "shows": [
+    {
+      "data": "2026-12-05",
+      "hora": "16h",
+      "evento": "Conferência de Mulheres Igreja Evangélica Chama da Palavra",
+      "local": "Rua Júlio Ribeiro, 460 - Bonsucesso",
+      "cidade": "Rio de Janeiro",
+      "artista": "Felipe Rodrigues",
+      "imagem": "agenda/S002-9a88339f.jpg"
+    },
     {
       "data": "2026-12-13",
       "hora": "18h30",
