@@ -1,10 +1,11 @@
 {
-  "atualizado_em": "2026-12-05T00:19:02-03:00",
+  "atualizado_em": "2026-12-05T00:19:26-03:00",
   "shows": [
     {
       "data": "2026-12-05",
       "hora": "16h",
       "evento": "Conferência de Mulheres",
+      "local": "AD. Vida em Plenitude",
       "cidade": "Rio de Janeiro",
       "artista": "Felipe Rodrigues"
     },
