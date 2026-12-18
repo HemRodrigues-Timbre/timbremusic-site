@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T21:50:11-03:00",
+  "atualizado_em": "2026-12-17T21:50:35-03:00",
   "shows": [
     {
       "data": "2027-01-10",
@@ -7,7 +7,8 @@
       "evento": "3 dias de Clamor profético",
       "local": "Igreja Batista Ministério da Fé",
       "cidade": "Belford Roxo",
-      "artista": "Hemmely Rodrigues"
+      "artista": "Hemmely Rodrigues",
+      "imagem": "agenda/S015-e000d44a.jpg"
     }
   ]
 }
